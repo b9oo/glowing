@@ -1,0 +1,17 @@
+{
+    "name": "neoneffects",
+    "version": "1.0.0",
+    "description": "Cool neon particle effects, explosions, trails, and screen shake for your Arcade games!",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "icon": "./icon.png",
+    "targetVersions": {
+        "target": "arcade",
+        "pxt": "8.0.0"
+    }
+}
